@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Private Security Resume</title>
+    <link rel="icon" href="">
+    <link rel="stylesheet" href="">
+</head>
+<body>
+    <span><a href="#About">About Me</a></span>&nbsp;
+    <span><a href="#Denali Universal Services">Denali Universal Services</a></span>&nbsp;
+    <span><a href="#Lockheed Martin">Lockheed Matrin</a></span>&nbsp;
+    <span><a href="Certifications">Certifications</a></span>&nbsp;
+    <span><a href="#footer">End</a></span>&nbsp;<br><br>
+    <a href="" target="_blank"><img src="https://cdn-icons-png.flaticon.com/512/8730/8730963.png"
+            alt="Photo" width="150" height="150"></a><br>
+    <h4>Click to view my info!</h4>
+    <div id="showDate"></div>
+    <header>
+        <h1>Zak Lockman's Private Security Resume</h1>
+        <p><em>Click on the links to view my cover letter & career goals.</em></p>
+        <nav>
+            <ul>
+                <li><a class="nav-link" href="" target="_blank">Cover Letter</a></li>
+                <li><a class="nav-link" href="" target="_blank">Career Goals</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section id="About">
+            <h2>Where my Journey has taken me so far...</h2>
+            <p style="white-space: pre-line;">Dedicated Security, IT, Cybersecurity, Systems Admin, and Network Admin Professional. Six years of IT experience. Security guard, Systems Admin, local and federal government contractor work experience. U.S. Army and Coast Guard Veteran. A strong record of improving and maintaining systems performance. Proficient in Infosec, IT, legal, contracts, security, database management, inventory management, and personnel management. Holder of certifications including CompTIA 
+Security+, A+, and Splunk Core Certified User. TWIC card holder. Expected to graduate with a BS in 
+Network Engineering and Security in Jan 2028.</p>
+        </section>
+        <hr>
+        <section id="#Denali Universal Services">
+            <img src="https://denaliuniversal.com/wp-content/uploads/2024/04/Our-Services.png" alt="Logo" width="120" height="90">
+            <h2>Denali Universal Services</h2>
+            <h3>Security Guard: <em>Core Duties</em></h3>
+            <ul>
+                <li>Working within a remote location for the security of major utility facility and surrounding grounds.</li>
+                <li>Keeping an accurate log of all incoming personnel, ensuring all have clearance to be within the area.</li>
+                <li>Making routine patrols of extensive grounds, being sure to note any and all physical and environmental changes and being sure to accurately record them.</li>
+                <li>Using surveillance software to monitor the facility both outside and inside. Checking for any disturbance to property or personnel.</li>
+                <li>Maintain licenses for handgun, and emergency medical training.</li>
+            </ul>
+        </section>
+        <hr>
+        <section id="#Lockheed Martin">
+            <img src="https://logos-world.net/wp-content/uploads/2022/02/Lockheed-Martin-Emblem.png" alt="Photo" width="125" height="65">
+            <h2>Lockheed Martin</h2>
+            <h3>Multi-Function Systems Admin: <em>Core Duties</em></h3>
+            <ul>
+                <li>Propelled work on Portable Maintenance Aids (PMAs) to ensure the safety of both Air 
+vehicle assets and flight crew pilots. Improved the full mission capability of the PMAs from 73 to 98 percent within three months. Cleared essential drives, updated programs, ensured latest security updates were installed, and troubleshot functionality of baseline PMA  functions. Ensured all SharePoint records of updates and changes to PMAs were completed.</li>
+                <li>Worked within both the Microsoft platform, and proprietary LM ALIS system and programs. Managing data across several programs and virtual machines.</li>
+                <li>Enforced AF and LM policy by using proprietary LM systems to track cleared roles. Create new accounts, update role permissions, and store records of such communications.</li>
+                <li>Processed and sent PMAs to be repaired off site. Noting damage, software issues, and laptop and computer malfunctions within the ALIS system software.</li>
+                <li>Acted as first contact customer service between Air Force (AF) client and LM admins.
+Building relationships with customers to better enhance PMA maintenance at the end user side.</li>
+            </ul>
+        </section>
+        <hr>
+        <!--This section is dedicated solely to the <table> element and its child elements. I used it to represent my certifications, however you can populate it with whatever you choose.-->
+        <section id="Certs"><style>
+table, th, td {
+  border:1px solid red;
+}
+</style>
+            <table>
+                <caption><strong>Certifications</strong></caption>
+                <thead>
+                    <tr>
+                        <th>Certifcation</th>
+                        <td>Registration Number</td>
+                        <td>Date Completed</td>
+                        <td>Expiration Date</td>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>CompTIA Sec+</td>
+                        <td>COMP001021903859</td>
+                        <td>08/05/2024</td>
+                        <td>08/05/2027</td>
+                    </tr>
+                    <tr>
+                        <td>CompTIA A+</td>
+                        <td>COMP001021903859</td>
+                        <td>07/01/2024</td>
+                        <td>07/01/2027</td>
+                    </tr>
+                    <tr>
+                        <td>Splunk CCU</td>
+                        <td>---</td>
+                        <td>10/15/2024</td>
+                        <td>10/15/2027</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+        <article>
+            <h3>Securitas, Securitatis, Integritas</h3>
+        </article>
+    </main>
+    <footer id="footer">
+        <span><em>Resume<br> <a href="mailto:"><em>EmailMe</em></a></em></span>
+    </footer>
+</body>
+<button type="button" onclick="displayDate()">
+Click Me To Display Date and Time.
+</button>
+<script>
+    document.getElementById("showDate").textContent = "Date: " + new Date().toDateString();
+    console.log("Hello World!")
+</script>
+
+</html>
